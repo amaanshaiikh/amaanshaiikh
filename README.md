@@ -37,7 +37,7 @@
 ---
 
 ## 📈 Most Used Languages
-![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=radical)
+![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=amaanshaikh&layout=compact&theme=radical)
 
 ---
 
